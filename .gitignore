@@ -1,0 +1,7 @@
+# Bo qua file khoa tam cua Microsoft Word khi dang mo file
+~$*.docx
+~$*.doc
+
+# Bo qua file rac cua he dieu hanh
+Thumbs.db
+.DS_Store
